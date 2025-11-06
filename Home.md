@@ -55,7 +55,3 @@ server.port=1234
 [Server] OK BYE
 </code></pre>
 <hr>
-<p>필요하면 <strong>README.md 형식 + 마크다운 스타일 개선</strong>, 또는 <strong>보고서 형식</strong>으로도 만들어줄까?<br>
-말만 해 😊</p></body></html><!--EndFragment-->
-</body>
-</html>
